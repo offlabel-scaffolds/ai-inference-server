@@ -1,0 +1,38 @@
+{
+  "name": "ai-inference-server",
+  "description": "Scalable inference server with batching, GPU support, and rate limiting",
+  "tech": [
+    "FastAPI",
+    "vLLM",
+    "PyTorch",
+    "Redis",
+    "Python"
+  ],
+  "categories": [
+    "ai-ml",
+    "backend"
+  ],
+  "usecases": [
+    "ai-ml",
+    "api",
+    "enterprise"
+  ],
+  "maturity": "stable",
+  "complexity": "advanced",
+  "features": [
+    "batching",
+    "gpu-support",
+    "rate-limiting",
+    "monitoring",
+    "docker",
+    "kubernetes"
+  ],
+  "hasDemo": false,
+  "hasCLI": false,
+  "securityFeatures": [
+    "rate-limiting",
+    "authentication",
+    "input-validation"
+  ],
+  "lastUpdated": "2025-01-03"
+}
