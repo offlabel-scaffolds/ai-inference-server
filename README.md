@@ -2,16 +2,16 @@
 
 Scalable inference server with batching, GPU support, and rate limiting
 
-## 🎯 Features
+## What's Inside
 
-- ✅ Batching
-- ✅ Gpu Support
-- ✅ Rate Limiting
-- ✅ Monitoring
-- ✅ Docker
-- ✅ Kubernetes
+- Batching
+- Gpu Support
+- Rate Limiting
+- Monitoring
+- Docker
+- Kubernetes
 
-## 🚀 Quick Start
+## Running Locally
 
 ```bash
 # Clone the repository
@@ -34,7 +34,7 @@ pytest
 docker build -t ${scaffold.name} .
 ```
 
-## 📦 Tech Stack
+## Stack
 
 - FastAPI
 - vLLM
@@ -42,31 +42,31 @@ docker build -t ${scaffold.name} .
 - Redis
 - Python
 
-## 🏗️ Architecture
+## ️ Architecture
 
 ```
 ai-inference-server/
-├── src/                    # Source code
-│   ├── core/              # Core functionality
-│   ├── utils/             # Utilities
-│   └── config/            # Configuration
-├── tests/                  # Test files
-│   ├── unit/              # Unit tests
-│   └── integration/       # Integration tests
-├── docs/                   # Documentation
-├── .github/workflows/      # CI/CD pipelines
+├── src/ # Source code
+│ ├── core/ # Core functionality
+│ ├── utils/ # Utilities
+│ └── config/ # Configuration
+├── tests/ # Test files
+│ ├── unit/ # Unit tests
+│ └── integration/ # Integration tests
+├── docs/ # Documentation
+├── .github/workflows/ # CI/CD pipelines
 ├── Dockerfile
 ├── docker-compose.yml
 └── README.md
 ```
 
-## 🔒 Security Features
+## Security Features
 
-- ✅ Rate Limiting
-- ✅ Authentication
-- ✅ Input Validation
+- Rate Limiting
+- Authentication
+- Input Validation
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Run all tests
@@ -79,7 +79,7 @@ pytest --cov
 pytest tests/unit
 ```
 
-## 📊 Monitoring & Observability
+## Monitoring & Observability
 
 - Structured logging
 - Metrics collection
@@ -87,7 +87,7 @@ pytest tests/unit
 - Performance monitoring
 
 
-## 🚢 Deployment
+## Deployment
 
 ### Docker
 ```bash
@@ -105,7 +105,7 @@ kubectl apply -f k8s/
 docker-compose up -d
 ```
 
-## 📚 Documentation
+## Documentation
 
 - [Getting Started](./docs/getting-started.md)
 - [Configuration](./docs/configuration.md)
@@ -113,15 +113,15 @@ docker-compose up -d
 - [Deployment Guide](./docs/deployment.md)
 - [Security Best Practices](./docs/security.md)
 
-## 🤝 Contributing
+## Contributing
 
 Contributions welcome! Please read our [Contributing Guide](CONTRIBUTING.md).
 
-## 📄 License
+## License
 
 MIT - Built by Augustus Rivers at Offlabel Design
 
-## 💬 Support
+## Support
 
 - **Email:** hello@offlabel.design
 - **GitHub:** https://github.com/offlabel-scaffolds/ai-inference-server
